@@ -15,8 +15,8 @@ print('#' * 90)
 with open('configuration.txt') as f:
     print(f.readline(), end='')
     print(f.readline())
-
 print('#' * 90)
+
 # 3. list(f)
 with open('configuration.txt') as f:
     content = list(f)
