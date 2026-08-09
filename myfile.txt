@@ -1,0 +1,4 @@
+Line added with r+
+ 2nd line.
+Some text here.
+Another text.
