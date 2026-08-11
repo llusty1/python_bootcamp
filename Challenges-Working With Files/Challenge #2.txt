@@ -1,0 +1,7 @@
+Challenge #2
+
+Create a Python script that reads a text file into a list and then converts the list into a string that has the entire file content.
+
+Click to download a sample text file.
+
+Are you stuck? Do you want to see the solution to this exercise?

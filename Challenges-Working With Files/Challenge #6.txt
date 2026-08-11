@@ -1,0 +1,4 @@
+Challenge #6
+
+Write a Python program to count the number of lines, words, and characters in a text file.
+This is similar to the Linux `wc` command. Create a function, if possible.

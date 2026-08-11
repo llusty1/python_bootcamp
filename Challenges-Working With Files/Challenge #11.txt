@@ -1,0 +1,13 @@
+Challenge #11
+
+Consider this dictionary file.
+
+Write a Python script that finds the number of occurrences of each letter
+of the alphabet in all the words of the dictionary.
+Make a distinction between lower and uppercase letters.
+
+You want to see how many times 'a', 'A', 'b', 'B', 'c', 'C', 'd' and so on
+appear in all the words in the dictionary.
+
+Which is the most frequently used letter in English words?
+But the least frequently used one?

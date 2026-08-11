@@ -1,0 +1,4 @@
+Challenge #2
+
+Change the solution from the previous challenge and use
+: (colon) as the delimiter.

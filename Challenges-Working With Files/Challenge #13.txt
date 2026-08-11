@@ -1,0 +1,5 @@
+Challenge #13
+
+Continue the previous challenge and find the 3 most frequently used letters in all English Words.
+
+You should get: ('e', 67681), ('s', 50872), ('i', 50818)

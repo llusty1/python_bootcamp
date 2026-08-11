@@ -1,0 +1,4 @@
+Challenge #8
+
+Write a Python script that compares line by line
+two text files and displays the lines that differ.

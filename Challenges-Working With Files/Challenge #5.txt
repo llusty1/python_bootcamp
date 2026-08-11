@@ -1,0 +1,5 @@
+Challenge #5
+
+Change the solution from the previous challenge so that the script that prints out the
+last n lines of the file refreshes the output every 3 seconds (as the file changes or updates).
+This is similar to the tail -f Linux command.

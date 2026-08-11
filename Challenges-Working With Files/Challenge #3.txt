@@ -1,0 +1,7 @@
+Challenge #3
+
+Create a Python script that removes all empty lines including those that contain only spaces from a file.
+
+Click to download a sample text file.
+
+Are you stuck? Do you want to see the solution to this exercise?

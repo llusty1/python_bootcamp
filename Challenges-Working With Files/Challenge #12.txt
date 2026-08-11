@@ -1,0 +1,5 @@
+Challenge #12
+
+Change the solution from the previous challenge so that the script
+considers all letters lowercase
+(it makes no distinction between lower and uppercase letters).

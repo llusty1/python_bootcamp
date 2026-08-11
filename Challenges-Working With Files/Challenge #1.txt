@@ -1,0 +1,7 @@
+Challenge #1
+
+Consider this text file that contains multiple duplicate MAC addresses.
+
+Create a new file that contains only unique MAC addresses. Each MAC should be on its own line.
+
+Are you stuck? Do you want to see the solution to this exercise?

@@ -1,0 +1,9 @@
+How to solve these coding challenges:
+
+Write your solution in PyCharm or in your preferred Python IDE.
+
+If your solution is not correct, then try to understand the error
+messages, watch the video again, rewrite the solution, and test it again.
+Repeat this step until you get the correct solution.
+
+Save the solution in a file for future reference or recap.

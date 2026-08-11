@@ -1,0 +1,7 @@
+Challenge #10
+
+Consider the dictionary file from the previous challenge.
+
+Write a Python script that finds the first 100 longest words in the file.
+
+Tip: See how to get a sorted view of a dictionary.
