@@ -1,5 +1,5 @@
 import json
-friends = {"Dan": [20, "London", 3234342], "Maria": [25, "Madrid", 43525222]}
+friends = {"Dan": (20, "London", 3234342), "Maria": (25, "Madrid", 43525222)}
 
 # The JSON module has two functions for serialzing Python objects in JSON format
 # Dump which saves the data to a file on disk
